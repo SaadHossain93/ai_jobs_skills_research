@@ -1,0 +1,13 @@
+indicator,breakdown,value_2022,value_2024,unit,source_2022,source_2024
+Employed 15+,Total,70468,69096,thousand,LFS2022 T6.1.1 p48,LFS2024 T6.1.1 (screenshot)
+Employed 15+,Male,45612,46225,thousand,LFS2022 T6.1.1 p48,LFS2024 T6.1.1 (screenshot)
+Employed 15+,Female,24856,22871,thousand,LFS2022 T6.1.1 p48,LFS2024 T6.1.1 (screenshot)
+Employed 15-29,Total,24675,22826,thousand,LFS2022 T6.1.1 p48,LFS2024 T6.1.1 (screenshot)
+Employed 15-29,Male,12177,10992,thousand,LFS2022 T6.1.1 p48,LFS2024 T6.1.1 (screenshot)
+Employed 15-29,Female,12498,11834,thousand,LFS2022 T6.1.1 p48,LFS2024 T6.1.1 (screenshot)
+Employed 30-34,Female,4706,2512,thousand,LFS2022 T6.1.1 p48,LFS2024 T6.1.1 (screenshot)
+Employed 30-64,Total,42995,43366,thousand,LFS2022 T6.1.1 p48,LFS2024 T6.1.1 (screenshot)
+Employed 65+,Total,2798,2904,thousand,LFS2022 T6.1.1 p48,LFS2024 T6.1.1 (screenshot)
+Employed who are literate,Total,80.0,81.14,% of employed,LFS2022 T6.4.1 p52,LFS2024 T6.4.1 (screenshot)
+Employed who are literate,Male,78.9,80.02,% of employed,LFS2022 T6.4.1 p52,LFS2024 T6.4.1 (screenshot)
+Employed who are literate,Female,81.9,83.41,% of employed,LFS2022 T6.4.1 p52,LFS2024 T6.4.1 (screenshot)

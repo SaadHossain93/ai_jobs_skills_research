@@ -1,0 +1,94 @@
+kind,comparison,direction,item,label,share_2022,share_2023,share_2024,share_2025,change_pp
+skill,2022_to_2025_excl_break_items,fell,S1.7,"ESCO group (unverified): communication, collaboration and creativity",0.4129,0.4163,0.4567,0.3181,-9.48
+skill,2022_to_2025_excl_break_items,fell,S2.4,ESCO group (unverified): information skills,0.0492,0.0329,0.0365,0.0187,-3.06
+skill,2022_to_2025_excl_break_items,fell,S4.3,ESCO group (unverified): management skills,0.2363,0.2486,0.2706,0.2113,-2.5
+skill,2022_to_2025_excl_break_items,fell,S1.5,"ESCO group (unverified): communication, collaboration and creativity",0.9272,0.9347,0.9371,0.9081,-1.9
+skill,2022_to_2025_excl_break_items,fell,S1.4,"ESCO group (unverified): communication, collaboration and creativity",0.0548,0.0425,0.0542,0.0375,-1.73
+skill,2022_to_2025_excl_break_items,rose,S1.8,"ESCO group (unverified): communication, collaboration and creativity",0.1861,0.1827,0.2107,0.269,8.29
+skill,2022_to_2025_excl_break_items,rose,T6.1,ESCO group (unverified): life skills,0.0986,0.1101,0.1312,0.1748,7.62
+skill,2022_to_2025_excl_break_items,rose,T4.4,ESCO group (unverified): social and communication skills,0.1387,0.1444,0.1841,0.2012,6.25
+skill,2022_to_2025_excl_break_items,rose,S3.2,ESCO group (unverified): assisting and caring,0.0825,0.077,0.0762,0.1444,6.19
+skill,2022_to_2025_excl_break_items,rose,S1.3,"ESCO group (unverified): communication, collaboration and creativity",0.1254,0.1387,0.1343,0.1869,6.15
+skill,2022_to_2023_same_coding,fell,T2.1,ESCO group (unverified): thinking skills,0.6627,0.6407,0.6327,0.6935,-2.2
+skill,2022_to_2023_same_coding,fell,S2.4,ESCO group (unverified): information skills,0.0492,0.0329,0.0365,0.0187,-1.63
+skill,2022_to_2023_same_coding,fell,S1.4,"ESCO group (unverified): communication, collaboration and creativity",0.0548,0.0425,0.0542,0.0375,-1.23
+skill,2022_to_2023_same_coding,fell,T2.2,ESCO group (unverified): thinking skills,0.1282,0.1175,0.1591,0.1192,-1.07
+skill,2022_to_2023_same_coding,fell,S2.7,ESCO group (unverified): information skills,0.124,0.1175,0.1187,0.1343,-0.65
+skill,2022_to_2023_same_coding,rose,S8.5,ESCO group (unverified): working with machinery and specialised equipment,0.7669,0.8089,0.3706,0.296,4.21
+skill,2022_to_2023_same_coding,rose,S3.3,ESCO group (unverified): assisting and caring,0.2454,0.2617,0.322,0.2853,1.63
+skill,2022_to_2023_same_coding,rose,S2.0,ESCO group (unverified): information skills,0.2125,0.2284,0.2329,0.204,1.59
+skill,2022_to_2023_same_coding,rose,S4.9,ESCO group (unverified): management skills,0.0478,0.0617,0.0833,0.0883,1.39
+skill,2022_to_2023_same_coding,rose,S1.3,"ESCO group (unverified): communication, collaboration and creativity",0.1254,0.1387,0.1343,0.1869,1.33
+skill,2024_to_2025_same_coding,fell,S1.7,"ESCO group (unverified): communication, collaboration and creativity",0.4129,0.4163,0.4567,0.3181,-13.87
+skill,2024_to_2025_same_coding,fell,S4.7,ESCO group (unverified): management skills,0.1607,0.174,0.2228,0.1458,-7.7
+skill,2024_to_2025_same_coding,fell,T4.1,ESCO group (unverified): social and communication skills,0.2544,0.2673,0.3567,0.2812,-7.56
+skill,2024_to_2025_same_coding,fell,S8.5,ESCO group (unverified): working with machinery and specialised equipment,0.7669,0.8089,0.3706,0.296,-7.46
+skill,2024_to_2025_same_coding,fell,S4.3,ESCO group (unverified): management skills,0.2363,0.2486,0.2706,0.2113,-5.93
+skill,2024_to_2025_same_coding,rose,T3.1,ESCO group (unverified): self-management skills,0.6927,0.6871,0.6683,0.7438,7.56
+skill,2024_to_2025_same_coding,rose,S3.2,ESCO group (unverified): assisting and caring,0.0825,0.077,0.0762,0.1444,6.83
+skill,2024_to_2025_same_coding,rose,T2.1,ESCO group (unverified): thinking skills,0.6627,0.6407,0.6327,0.6935,6.07
+skill,2024_to_2025_same_coding,rose,S1.8,"ESCO group (unverified): communication, collaboration and creativity",0.1861,0.1827,0.2107,0.269,5.83
+skill,2024_to_2025_same_coding,rose,S1.3,"ESCO group (unverified): communication, collaboration and creativity",0.1254,0.1387,0.1343,0.1869,5.26
+skill,jumped_at_jan_2024_coding_change,,T3.4,ESCO group (unverified): self-management skills,0.3758,0.3708,1.0,1.0,62.92
+skill,jumped_at_jan_2024_coding_change,,T6.3,ESCO group (unverified): life skills,0.3623,0.3593,1.0,1.0,64.07
+skill,jumped_at_jan_2024_coding_change,,S8.5,ESCO group (unverified): working with machinery and specialised equipment,0.7669,0.8089,0.3706,0.296,-43.83
+skill,jumped_at_jan_2024_coding_change,,S4.8,ESCO group (unverified): management skills,0.3304,0.3425,0.4194,0.4417,7.7
+skill,jumped_at_jan_2024_coding_change,,T4.1,ESCO group (unverified): social and communication skills,0.2544,0.2673,0.3567,0.2812,8.95
+skill,jumped_at_jan_2024_coding_change,,S4.4,ESCO group (unverified): management skills,0.2569,0.2605,0.3409,0.2873,8.04
+skill,jumped_at_jan_2024_coding_change,,S3.3,ESCO group (unverified): assisting and caring,0.2454,0.2617,0.322,0.2853,6.03
+concept,2022_to_2025_excl_break_items,fell,DEI::Protected Class::Pregnancy,,0.1758,0.2073,0.1526,0.0921,-8.37
+concept,2022_to_2025_excl_break_items,fell,education::College or University::Bachelors::6,,0.4688,0.4621,0.4147,0.4048,-6.41
+concept,2022_to_2025_excl_break_items,fell,drug_background_criminal::background::backgroundcheck,,0.5256,0.5139,0.5732,0.4649,-6.07
+concept,2022_to_2025_excl_break_items,fell,tools::Patient care beds for specialty care::42191808.0,,0.075,0.0403,0.0163,0.0169,-5.81
+concept,2022_to_2025_excl_break_items,fell,tools::Levels::27111802.0,,0.9611,0.9617,0.9673,0.9212,-3.99
+concept,2022_to_2025_excl_break_items,rose,benefits::Retirement::401K,,0.0849,0.0843,0.098,0.273,18.81
+concept,2022_to_2025_excl_break_items,rose,benefits::Paid Leave::PTO,,0.0589,0.0591,0.096,0.2135,15.46
+concept,2022_to_2025_excl_break_items,rose,benefits::Retirement::pension,,0.0371,0.0438,0.0558,0.18,14.29
+concept,2022_to_2025_excl_break_items,rose,DEI::ProtectedClass::Family,,0.1615,0.2067,0.2317,0.2978,13.63
+concept,2022_to_2025_excl_break_items,rose,benefits::Vacation::sick leave,,0.076,0.0782,0.1036,0.2079,13.19
+concept,2022_to_2023_same_coding,fell,tools::Patient care beds for specialty care::42191808.0,,0.075,0.0403,0.0163,0.0169,-3.47
+concept,2022_to_2023_same_coding,fell,shift::Full Time::Predictable Hours,,0.1321,0.1028,0.1286,0.1798,-2.94
+concept,2022_to_2023_same_coding,fell,technology::Data base user interface and query software::43232306.0,,0.3103,0.2875,0.3262,0.2758,-2.28
+concept,2022_to_2023_same_coding,fell,tools::Facial shields::46181702.0,,0.2579,0.2409,0.1649,0.346,-1.71
+concept,2022_to_2023_same_coding,fell,tools::Surgical isolation or surgical masks::42131713.0,,0.2605,0.244,0.1685,0.3486,-1.65
+concept,2022_to_2023_same_coding,rose,DEI::ProtectedClass::Family,,0.1615,0.2067,0.2317,0.2978,4.52
+concept,2022_to_2023_same_coding,rose,DEI::TrumpDEIList::inclusion,,0.1377,0.175,0.3188,0.0734,3.73
+concept,2022_to_2023_same_coding,rose,DEI::Protected Class::Pregnancy,,0.1758,0.2073,0.1526,0.0921,3.15
+concept,2022_to_2023_same_coding,rose,DEI::TrumpDEIList::Gender,,0.1367,0.1661,0.1982,0.1073,2.94
+concept,2022_to_2023_same_coding,rose,DEI::ProtectedClass::Age,,0.2631,0.2899,0.3218,0.3423,2.68
+concept,2024_to_2025_same_coding,fell,DEI::TrumpDEIList::diversity,,0.2262,0.2399,0.4188,0.1635,-25.54
+concept,2024_to_2025_same_coding,fell,DEI::TrumpDEIList::inclusion,,0.1377,0.175,0.3188,0.0734,-24.54
+concept,2024_to_2025_same_coding,fell,drug_background_criminal::background::backgroundcheck,,0.5256,0.5139,0.5732,0.4649,-10.83
+concept,2024_to_2025_same_coding,fell,DEI::TrumpDEIList::equity,,0.0613,0.07,0.1296,0.0282,-10.14
+concept,2024_to_2025_same_coding,fell,DEI::TrumpDEIList::Gender,,0.1367,0.1661,0.1982,0.1073,-9.09
+concept,2024_to_2025_same_coding,rose,drug_background_criminal::will_hire::will_hire_formerly_incarcerated,,0.0002,0.0006,0.1407,0.4044,26.37
+concept,2024_to_2025_same_coding,rose,tools::Facial shields::46181702.0,,0.2579,0.2409,0.1649,0.346,18.12
+concept,2024_to_2025_same_coding,rose,tools::Surgical isolation or surgical masks::42131713.0,,0.2605,0.244,0.1685,0.3486,18.02
+concept,2024_to_2025_same_coding,rose,benefits::Retirement::401K,,0.0849,0.0843,0.098,0.273,17.5
+concept,2024_to_2025_same_coding,rose,DEI::TrumpDEIList::Women,,0.0496,0.0373,0.1808,0.3391,15.83
+concept,jumped_at_jan_2024_coding_change,,DEI::ProtectedClass::Veteran,,0.9317,0.9389,0.8843,0.8895,-5.46
+concept,jumped_at_jan_2024_coding_change,,DEI::Protected Class::Military,,0.9149,0.9173,0.8425,0.9121,-7.48
+concept,jumped_at_jan_2024_coding_change,,DEI::TrumpDEIList::Disability,,0.8921,0.897,0.7665,0.7649,-13.06
+concept,jumped_at_jan_2024_coding_change,,DEI::TrumpDEIList::diversity,,0.2262,0.2399,0.4188,0.1635,17.9
+concept,jumped_at_jan_2024_coding_change,,DEI::TrumpDEIList::inclusion,,0.1377,0.175,0.3188,0.0734,14.38
+concept,jumped_at_jan_2024_coding_change,,DEI::TrumpDEIList::Women,,0.0496,0.0373,0.1808,0.3391,14.35
+concept,jumped_at_jan_2024_coding_change,,drug_background_criminal::will_hire::will_hire_formerly_incarcerated,,0.0002,0.0006,0.1407,0.4044,14.01
+concept,jumped_at_jan_2024_coding_change,,DEI::TrumpDEIList::equity,,0.0613,0.07,0.1296,0.0282,5.95
+technology,2022_to_2025_excl_break_items,fell,Data base user interface and query software,,0.3103,0.2875,0.3262,0.2758,-3.45
+technology,2022_to_2025_excl_break_items,fell,Web page creation and editing software,,0.0679,0.072,0.0891,0.0623,-0.56
+technology,2022_to_2025_excl_break_items,fell,Analytical or scientific software,,0.029,0.0313,0.0224,0.0288,-0.02
+technology,2022_to_2025_excl_break_items,rose,Video creation and editing software,,0.022,0.029,0.0419,0.0591,3.71
+technology,2022_to_2025_excl_break_items,rose,Instant messaging software,,0.0028,0.003,0.0109,0.022,1.92
+technology,2022_to_2025_excl_break_items,rose,Web platform development software,,0.0893,0.096,0.1165,0.102,1.27
+technology,2022_to_2023_same_coding,fell,Data base user interface and query software,,0.3103,0.2875,0.3262,0.2758,-2.28
+technology,2022_to_2023_same_coding,rose,Video creation and editing software,,0.022,0.029,0.0419,0.0591,0.69
+technology,2022_to_2023_same_coding,rose,Web platform development software,,0.0893,0.096,0.1165,0.102,0.67
+technology,2022_to_2023_same_coding,rose,Web page creation and editing software,,0.0679,0.072,0.0891,0.0623,0.42
+technology,2022_to_2023_same_coding,rose,Analytical or scientific software,,0.029,0.0313,0.0224,0.0288,0.24
+technology,2022_to_2023_same_coding,rose,Instant messaging software,,0.0028,0.003,0.0109,0.022,0.02
+technology,2024_to_2025_same_coding,fell,Data base user interface and query software,,0.3103,0.2875,0.3262,0.2758,-5.04
+technology,2024_to_2025_same_coding,fell,Web page creation and editing software,,0.0679,0.072,0.0891,0.0623,-2.68
+technology,2024_to_2025_same_coding,fell,Web platform development software,,0.0893,0.096,0.1165,0.102,-1.45
+technology,2024_to_2025_same_coding,rose,Video creation and editing software,,0.022,0.029,0.0419,0.0591,1.73
+technology,2024_to_2025_same_coding,rose,Instant messaging software,,0.0028,0.003,0.0109,0.022,1.11
+technology,2024_to_2025_same_coding,rose,Analytical or scientific software,,0.029,0.0313,0.0224,0.0288,0.63

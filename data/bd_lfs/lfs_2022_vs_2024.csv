@@ -1,0 +1,129 @@
+indicator,breakdown,value_2022,value_2024,unit,source_2022,source_2024,note
+Working-age population 15+,Total,119.37,121.76,million,"LFS 2022 Table 5.1.1, p.38","LFS 2024 Table 5.1.1, p.40",2024 Table 5.2.1 (p.41) prints 121.75; Table 4.1.2 (p.28) prints 121.77
+Working-age population 15-29,Total,43.85,42.27,million,"LFS 2022 Table 5.1.1, p.38","LFS 2024 Table 5.1.1, p.40",
+Total population,Total,169.87,173.64,million,"LFS 2022 Table 5.1.1, p.38","LFS 2024 Table 5.1.1, p.40",
+Labour force 15+,Total,73.05,71.71,million,"LFS 2022 Table 5.2.1, p.38","LFS 2024 Table 5.2.1, p.41",2024 report Figure 5.3 (p.44) gives 2023 = 73.45
+Labour force 15+,Male,47.27,48.02,million,"LFS 2022 Table 5.2.1, p.38","LFS 2024 Table 5.2.1, p.41",2023 = 48.12 (2024 Fig 5.3)
+Labour force 15+,Female,25.78,23.69,million,"LFS 2022 Table 5.2.1, p.38","LFS 2024 Table 5.2.1, p.41",2023 = 25.33 (2024 Fig 5.3)
+Labour force 15+,Rural,54.69,52.97,million,"LFS 2022 Table 5.2.1, p.38","LFS 2024 Table 5.2.1, p.41",2023 = 54.44 (2024 Fig 5.4)
+Labour force 15+,Urban,18.36,18.74,million,"LFS 2022 Table 5.2.1, p.38","LFS 2024 Table 5.2.1, p.41",2023 = 19.01 (2024 Fig 5.4)
+Labour force participation rate 15+,Total,61.2,58.90,%,"LFS 2022 Table 5.3.1, p.40","LFS 2024 Table 5.3.1, p.42",2022 key indicators print 61.20
+Labour force participation rate 15+,Male,80.0,79.96,%,"LFS 2022 Table 5.3.1, p.40","LFS 2024 Table 5.3.1, p.42",2024 Table 5.2.1 (p.41) prints 79.97
+Labour force participation rate 15+,Female,42.8,38.40,%,"LFS 2022 Table 5.3.1, p.40","LFS 2024 Table 5.3.1, p.42",2022 key indicators print 42.77; 2024 Table 5.3.2 total row prints 38.39
+Labour force participation rate 15+,Rural,65.5,62.42,%,"LFS 2022 Table 5.3.1, p.40","LFS 2024 Table 5.3.1, p.42",
+Labour force participation rate 15+,Urban,51.2,50.79,%,"LFS 2022 Table 5.3.1, p.40","LFS 2024 Table 5.3.1, p.42",2024 Table 5.2.1 prints 50.8
+Labour force participation rate 15+,Urban female,23.7,22.52,%,"LFS 2022 Table 5.3.1, p.40","LFS 2024 Table 5.3.1, p.42",
+Labour force participation rate 15+,Rural female,51.0,45.34,%,"LFS 2022 Table 5.3.1, p.40","LFS 2024 Table 5.3.1, p.42",
+Labour force participation rate,Age 15-29,61.2,58.74,%,"LFS 2022 Table 5.3.1, p.40","LFS 2024 Table 5.3.1, p.42",
+Labour force participation rate,Age 15-29 male,66,62.97,%,"LFS 2022 Table 5.3.1, p.40","LFS 2024 Table 5.3.1, p.42",
+Labour force participation rate,Age 15-29 female,56.9,55.05,%,"LFS 2022 Table 5.3.1, p.40","LFS 2024 Table 5.3.1, p.42",
+Labour force participation rate,Age 30-64,64.9,62.13,%,"LFS 2022 Table 5.3.1, p.40","LFS 2024 Table 5.3.1, p.42",
+Labour force participation rate,Age 65+,32.4,33.45,%,"LFS 2022 Table 5.3.1, p.40","LFS 2024 Table 5.3.1, p.42",
+Youth labour force 15-29,Total,26.82,24.825,million,"LFS 2022 Table 5.2.2, p.39","LFS 2024 Table 5.2.2, p.41","2022 printed 26,824 thousand; 2024 printed 24,825 thousand"
+Labour force participation rate by education,None,53.7,53.51,%,"LFS 2022 Table 5.3.2, p.41","LFS 2024 Table 5.3.2, p.43","'None' in ch.5 covers far more people than 'None' in Table 4.2.2, so the groups are defined differently between chapters"
+Labour force participation rate by education,Primary,70.5,67.14,%,"LFS 2022 Table 5.3.2, p.41","LFS 2024 Table 5.3.2, p.43",
+Labour force participation rate by education,Secondary,61.7,59.34,%,"LFS 2022 Table 5.3.2, p.41","LFS 2024 Table 5.3.2, p.43",
+Labour force participation rate by education,Higher secondary,53.1,48.62,%,"LFS 2022 Table 5.3.2, p.41","LFS 2024 Table 5.3.2, p.43",
+Labour force participation rate by education,Tertiary,64.5,61.08,%,"LFS 2022 Table 5.3.2, p.41","LFS 2024 Table 5.3.2, p.43",
+Labour force participation rate by education,Tertiary male,75.8,73.43,%,"LFS 2022 Table 5.3.2, p.41","LFS 2024 Table 5.3.2, p.43",
+Labour force participation rate by education,Tertiary female,45.7,40.33,%,"LFS 2022 Table 5.3.2, p.41","LFS 2024 Table 5.3.2, p.43",
+Labour force by education,Tertiary,6639,6534,thousand,"LFS 2022 Table 5.3.2, p.41","LFS 2024 Table 5.3.2, p.43",
+Labour force by education,Higher secondary,6090,5705,thousand,"LFS 2022 Table 5.3.2, p.41","LFS 2024 Table 5.3.2, p.43",
+Literacy rate 15+,Total,77.7,78.98,%,"LFS 2022 Table 4.1.1, p.27","LFS 2024 Table 4.1.1, p.28",
+Literacy rate 15+,Male,79.5,80.5,%,"LFS 2022 Table 4.1.1, p.27","LFS 2024 Table 4.1.1, p.28",2022 Table 4.1.2 prints 79.6
+Literacy rate 15+,Female,75.8,77.49,%,"LFS 2022 Table 4.1.1, p.27","LFS 2024 Table 4.1.1, p.28",
+Literacy rate,Age 15-29,95.5,94.66,%,"LFS 2022 Table 4.1.1, p.27","LFS 2024 Table 4.1.1, p.28",
+"Completed education, population 15+",None,1.35,0.87,% of 15+,"LFS 2022 Table 4.2.2, p.30","LFS 2024 Table 4.2.2, p.31",
+"Completed education, population 15+",Primary,31.56,34.19,% of 15+,"LFS 2022 Table 4.2.2, p.30","LFS 2024 Table 4.2.2, p.31",
+"Completed education, population 15+",Secondary,49.88,46.56,% of 15+,"LFS 2022 Table 4.2.2, p.30","LFS 2024 Table 4.2.2, p.31",
+"Completed education, population 15+",Higher secondary,8.46,8.93,% of 15+,"LFS 2022 Table 4.2.2, p.30","LFS 2024 Table 4.2.2, p.31",
+"Completed education, population 15+",Tertiary,7.79,8.24,% of 15+,"LFS 2022 Table 4.2.2, p.30","LFS 2024 Table 4.2.2, p.31",
+"Completed education, population 15+",Tertiary male,9.54,10.81,% of 15+,"LFS 2022 Table 4.2.2, p.30","LFS 2024 Table 4.2.2, p.31",
+"Completed education, population 15+",Tertiary female,5.78,5.74,% of 15+,"LFS 2022 Table 4.2.2, p.30","LFS 2024 Table 4.2.2, p.31",
+"Currently attending school, population 15+",Total,12.43,11.78,% of 15+,"LFS 2022 Table 4.2.1, p.29","LFS 2024 Table 4.2.1, p.30",
+"Never attended school, population 15+",Total,21.35,20.72,% of 15+,"LFS 2022 Table 4.2.1, p.29","LFS 2024 Table 4.2.1, p.30",
+Received vocational training in last 12 months,Total,1.46,0.48,% of 15+,"LFS 2022 Table 4.3.1, p.30","LFS 2024 Table 4.3.1, p.32","Reference period as printed: Jan-Dec 2021 (2022 report, p.30) and Jan-Dec 2023 (2024 report, p.31); 2024 = 0.58 million people"
+Received vocational training in last 12 months,Male,1.87,0.67,% of 15+,"LFS 2022 Table 4.3.1, p.30","LFS 2024 Table 4.3.1, p.32",
+Received vocational training in last 12 months,Female,1.06,0.29,% of 15+,"LFS 2022 Table 4.3.1, p.30","LFS 2024 Table 4.3.1, p.32",
+Received vocational training in last 12 months,Rural,1.49,0.47,% of 15+,"LFS 2022 Table 4.3.1, p.30","LFS 2024 Table 4.3.1, p.32",
+Received vocational training in last 12 months,Urban,1.39,0.49,% of 15+,"LFS 2022 Table 4.3.1, p.30","LFS 2024 Table 4.3.1, p.32",
+Type of training (share of those trained),Computer,32.78,41.68,% of trained,"LFS 2022 Table 4.3.3, p.32","LFS 2024 Table 4.3.3, p.34",
+Type of training (share of those trained),"Computer, female",26.48,43.59,% of trained,"LFS 2022 Table 4.3.3, p.32","LFS 2024 Table 4.3.3, p.34",
+Type of training (share of those trained),Ready-made garments,15.71,7.82,% of trained,"LFS 2022 Table 4.3.3, p.32","LFS 2024 Table 4.3.3, p.34",
+Type of training (share of those trained),Driving and motor mechanic,7.92,7.28,% of trained,"LFS 2022 Table 4.3.3, p.32","LFS 2024 Table 4.3.3, p.34",
+Type of training (share of those trained),Foreign language,1.42,7,% of trained,"LFS 2022 Table 4.3.3, p.32","LFS 2024 Table 4.3.3, p.34",
+Type of training (share of those trained),Non-crop agricultural activities,4.40,9.54,% of trained,"LFS 2022 Table 4.3.3, p.32","LFS 2024 Table 4.3.3, p.34",
+Type of training (share of those trained),Health and paramedical,5.50,3.65,% of trained,"LFS 2022 Table 4.3.3, p.32","LFS 2024 Table 4.3.3, p.34",
+Duration of training (share of those trained),1-3 months,29.11,27.79,% of trained,"LFS 2022 Table 4.3.2, p.31","LFS 2024 Table 4.3.2, p.33",
+Duration of training (share of those trained),Less than 1 week,13,17.39,% of trained,"LFS 2022 Table 4.3.2, p.31","LFS 2024 Table 4.3.2, p.33",
+Source of training (share of those trained),Government institute,32.44,47.92,% of trained,"LFS 2022 Table 4.3.4, p.33","LFS 2024 Table 4.3.4, p.35",
+Source of training (share of those trained),Private institute,44.56,39.6,% of trained,"LFS 2022 Table 4.3.4, p.33","LFS 2024 Table 4.3.4, p.35",
+Source of training (share of those trained),NGO,6.97,5.68,% of trained,"LFS 2022 Table 4.3.4, p.33","LFS 2024 Table 4.3.4, p.35",
+Unemployed population 15+,Total,2.58,2.62,million,"LFS 2022 key indicators, p.xxx-xxxi","LFS 2024 executive summary, p.I",2024 figure is from the summary text (underutilization paragraph); chapter 8 not in uploaded pages
+Unemployment rate 15+,Total,3.53,3.66,%,"LFS 2022 Table 8.3.1, p.75",LFS 2024 Table 8.3.1 (screenshot),Printed in 2024 Table 8.3.1; earlier derived value was 3.65 (2.62 / 71.71)
+"Average weekly hours, employed",Total,47,48,hours,"LFS 2022 Table 10.1.1, p.91","LFS 2024 executive summary, p.I",2024 chapter 10 not in uploaded pages
+"Average weekly hours, employed",Agriculture,39,39,hours,"LFS 2022 Table 10.1.1, p.91","LFS 2024 executive summary, p.I",
+"Average weekly hours, employed",Industry,52,53,hours,"LFS 2022 Table 10.1.1, p.91","LFS 2024 executive summary, p.I",
+"Average weekly hours, employed",Service,50,51,hours,"LFS 2022 Table 10.1.1, p.91","LFS 2024 executive summary, p.I",
+Average monthly wage/salary income,Total,13669,15554,Taka (nominal),"LFS 2022 Table 10.4.1, p.94","LFS 2024 executive summary, p.I","Wage and salary earners only; nominal, not adjusted for inflation"
+Average monthly wage/salary income,Male,14180,16105,Taka (nominal),"LFS 2022 Table 10.4.1, p.94","LFS 2024 executive summary, p.I",
+Average monthly wage/salary income,Female,11093,12681,Taka (nominal),"LFS 2022 Table 10.4.1, p.94","LFS 2024 executive summary, p.I",
+Average monthly wage/salary income,Urban,16096,17708,Taka (nominal),"LFS 2022 Table 10.4.1, p.94","LFS 2024 executive summary, p.I",
+Average monthly wage/salary income,Rural,12195,14131,Taka (nominal),"LFS 2022 Table 10.4.1, p.94","LFS 2024 executive summary, p.I",
+Average monthly wage/salary income by occupation,Managers,36139,37965,Taka (nominal),"LFS 2022 Table 10.4.1, p.94","LFS 2024 executive summary, p.I",2022 table title says 'by industry' but rows are occupations
+Average monthly wage/salary income by occupation,Elementary occupations,9618,10661,Taka (nominal),"LFS 2022 Table 10.4.1, p.94","LFS 2024 executive summary, p.I",2024 summary calls elementary the lowest; in 2022 the lowest was skilled agricultural (9414)
+Average monthly wage/salary income by occupation,"Skilled agricultural, forestry and fishery",9414,not in uploaded 2024 pages,Taka (nominal),"LFS 2022 Table 10.4.1, p.94",,
+Average monthly wage/salary income by occupation,Professionals,21187,not in uploaded 2024 pages,Taka (nominal),"LFS 2022 Table 10.4.1, p.94",,
+Average monthly wage/salary income by occupation,Technicians and associate professionals,19518,not in uploaded 2024 pages,Taka (nominal),"LFS 2022 Table 10.4.1, p.94",,
+Average monthly wage/salary income by occupation,Clerical support workers,19945,not in uploaded 2024 pages,Taka (nominal),"LFS 2022 Table 10.4.1, p.94",,
+Average monthly wage/salary income by occupation,Service and sales workers,12745,not in uploaded 2024 pages,Taka (nominal),"LFS 2022 Table 10.4.1, p.94",,
+Average monthly wage/salary income by occupation,Craft and related trades,12266,not in uploaded 2024 pages,Taka (nominal),"LFS 2022 Table 10.4.1, p.94",,
+Average monthly wage/salary income by occupation,Plant and machine operators,12953,not in uploaded 2024 pages,Taka (nominal),"LFS 2022 Table 10.4.1, p.94",,
+Labour underutilization,Total underutilized,6.763,6.30,million,"LFS 2022 Table 12.1.4, p.114","LFS 2024 executive summary, p.I","2022 printed 6,763 thousand"
+Labour underutilization,Unemployed share,38.2,41.67,% of underutilized,"LFS 2022 Table 12.1.4, p.114","LFS 2024 executive summary, p.I",
+Labour underutilization,Time-related underemployed (<40 hours) share,41.8,31.33,% of underutilized,"LFS 2022 Table 12.1.4, p.114","LFS 2024 executive summary, p.I",2022 = 2.828 million; 2024 = 1.97 million
+Labour underutilization,Potential labour force share,20.0,27.00,% of underutilized,"LFS 2022 Table 12.1.4, p.114","LFS 2024 executive summary, p.I",2022 = 1.353 million; 2024 = 1.70 million
+"NEET rate, youth 15-29",Total,22,20.3,% of youth 15-29,"LFS 2022 Table 9.6.1, p.88","LFS 2024 executive summary, p.I","2022 = 9,649 thousand; 2024 = 8.56 million"
+"NEET rate, youth 15-29",Male,16.2,14.1,% of youth 15-29,"LFS 2022 Table 9.6.1, p.88","LFS 2024 executive summary, p.I","2022 = 3,333 thousand; 2024 = 2.77 million"
+"NEET rate, youth 15-29",Female,27.1,25.6,% of youth 15-29,"LFS 2022 Table 9.6.1, p.88","LFS 2024 executive summary, p.I","2022 = 6,316 thousand; 2024 = 5.79 million"
+NEET youth by area (share of all NEET),Urban,52.4,57.8,% of NEET,"LFS 2022 Table 9.6.1, p.88","LFS 2024 executive summary, p.I",
+NEET youth by area (share of all NEET),Rural,47.6,42.2,% of NEET,"LFS 2022 Table 9.6.1, p.88","LFS 2024 executive summary, p.I",
+Youth unemployment rate,Age 15-29,8,not in uploaded 2024 pages,%,"LFS 2022 Table 9.4.1, p.84",,2024 values for these breakdowns are in lfs_unemployment_by_education_2022_vs_2024.csv and lfs_unemployment_rate_age_2022_vs_2024.csv
+Youth unemployment rate,Age 15-29 male,10.2,not in uploaded 2024 pages,%,"LFS 2022 Table 9.4.1, p.84",,2024 values for these breakdowns are in lfs_unemployment_by_education_2022_vs_2024.csv and lfs_unemployment_rate_age_2022_vs_2024.csv
+Youth unemployment rate,Age 15-29 female,5.7,not in uploaded 2024 pages,%,"LFS 2022 Table 9.4.1, p.84",,2024 values for these breakdowns are in lfs_unemployment_by_education_2022_vs_2024.csv and lfs_unemployment_rate_age_2022_vs_2024.csv
+Youth unemployment rate,Age 15-24,10.97,not in uploaded 2024 pages,%,"LFS 2022 Table 8.3.1, p.75",,2024 values for these breakdowns are in lfs_unemployment_by_education_2022_vs_2024.csv and lfs_unemployment_rate_age_2022_vs_2024.csv
+Unemployment rate 15+,Male,3.50,not in uploaded 2024 pages,%,"LFS 2022 Table 8.3.1, p.75",,2024 values for these breakdowns are in lfs_unemployment_by_education_2022_vs_2024.csv and lfs_unemployment_rate_age_2022_vs_2024.csv
+Unemployment rate 15+,Female,3.59,not in uploaded 2024 pages,%,"LFS 2022 Table 8.3.1, p.75",,2024 values for these breakdowns are in lfs_unemployment_by_education_2022_vs_2024.csv and lfs_unemployment_rate_age_2022_vs_2024.csv
+Unemployment rate by education,None,1.07,not in uploaded 2024 pages,%,"LFS 2022 Table 8.4.1, p.75",,2024 values for these breakdowns are in lfs_unemployment_by_education_2022_vs_2024.csv and lfs_unemployment_rate_age_2022_vs_2024.csv
+Unemployment rate by education,Primary,1.69,not in uploaded 2024 pages,%,"LFS 2022 Table 8.4.1, p.75",,2024 values for these breakdowns are in lfs_unemployment_by_education_2022_vs_2024.csv and lfs_unemployment_rate_age_2022_vs_2024.csv
+Unemployment rate by education,Secondary,2.82,not in uploaded 2024 pages,%,"LFS 2022 Table 8.4.1, p.75",,2024 values for these breakdowns are in lfs_unemployment_by_education_2022_vs_2024.csv and lfs_unemployment_rate_age_2022_vs_2024.csv
+Unemployment rate by education,Higher secondary,8.78,not in uploaded 2024 pages,%,"LFS 2022 Table 8.4.1, p.75",,2024 values for these breakdowns are in lfs_unemployment_by_education_2022_vs_2024.csv and lfs_unemployment_rate_age_2022_vs_2024.csv
+Unemployment rate by education,Tertiary,12.0,not in uploaded 2024 pages,%,"LFS 2022 Table 8.4.1, p.75",,2024 values for these breakdowns are in lfs_unemployment_by_education_2022_vs_2024.csv and lfs_unemployment_rate_age_2022_vs_2024.csv
+Unemployment rate by education,Tertiary male,9.49,not in uploaded 2024 pages,%,"LFS 2022 Table 8.4.1, p.75",,2024 values for these breakdowns are in lfs_unemployment_by_education_2022_vs_2024.csv and lfs_unemployment_rate_age_2022_vs_2024.csv
+Unemployment rate by education,Tertiary female,18.88,not in uploaded 2024 pages,%,"LFS 2022 Table 8.4.1, p.75",,2024 values for these breakdowns are in lfs_unemployment_by_education_2022_vs_2024.csv and lfs_unemployment_rate_age_2022_vs_2024.csv
+Employed population 15+,Total,70.47,69.09 (derived),million,"LFS 2022 Table 6.3.1, p.50",derived: 71.71 - 2.62,2024 chapter 6 not in uploaded pages
+Employment by broad sector,Agriculture,45.4,not in uploaded 2024 pages,% of employed,"LFS 2022 Table 6.3.1, p.50",,
+Employment by broad sector,Industry,17.0,not in uploaded 2024 pages,% of employed,"LFS 2022 Table 6.3.1, p.50",,
+Employment by broad sector,Service,37.6,not in uploaded 2024 pages,% of employed,"LFS 2022 Table 6.3.1, p.50",,
+Employment by occupation (BSCO 2020),Managers,1.3,not in uploaded 2024 pages,% of employed,"LFS 2022 Table 6.2.1, p.49",,
+Employment by occupation (BSCO 2020),Professionals,4.8,not in uploaded 2024 pages,% of employed,"LFS 2022 Table 6.2.1, p.49",,
+Employment by occupation (BSCO 2020),Technicians and associate professionals,3.8,not in uploaded 2024 pages,% of employed,"LFS 2022 Table 6.2.1, p.49",,
+Employment by occupation (BSCO 2020),Clerical support workers,1.2,not in uploaded 2024 pages,% of employed,"LFS 2022 Table 6.2.1, p.49",,
+Employment by occupation (BSCO 2020),Service and sales workers,13.7,not in uploaded 2024 pages,% of employed,"LFS 2022 Table 6.2.1, p.49",,
+Employment by occupation (BSCO 2020),"Skilled agricultural, forestry and fishery",43.4,not in uploaded 2024 pages,% of employed,"LFS 2022 Table 6.2.1, p.49",,
+Employment by occupation (BSCO 2020),Craft and related trades,14.2,not in uploaded 2024 pages,% of employed,"LFS 2022 Table 6.2.1, p.49",,
+Employment by occupation (BSCO 2020),Plant and machine operators,7.6,not in uploaded 2024 pages,% of employed,"LFS 2022 Table 6.2.1, p.49",,
+Employment by occupation (BSCO 2020),Elementary occupations,10.0,not in uploaded 2024 pages,% of employed,"LFS 2022 Table 6.2.1, p.49",,
+Employment by industry (BSIC 2020),Manufacturing,11.26,not in uploaded 2024 pages,% of employed,"LFS 2022 Table 6.3.2, p.51",,
+Employment by industry (BSIC 2020),Information and communication,0.36,not in uploaded 2024 pages,% of employed,"LFS 2022 Table 6.3.2, p.51",,
+Employment by education,None,20.1,not in uploaded 2024 pages,% of employed,"LFS 2022 Table 6.4.2, p.53",,
+Employment by education,Primary,26.6,not in uploaded 2024 pages,% of employed,"LFS 2022 Table 6.4.2, p.53",,
+Employment by education,Secondary,36.2,not in uploaded 2024 pages,% of employed,"LFS 2022 Table 6.4.2, p.53",,
+Employment by education,Higher secondary,7.9,not in uploaded 2024 pages,% of employed,"LFS 2022 Table 6.4.2, p.53",,
+Employment by education,Tertiary,8.3,not in uploaded 2024 pages,% of employed,"LFS 2022 Table 6.4.2, p.53",,
+Informal employment share,Total,84.9,not in uploaded 2024 pages,% of employed,"LFS 2022 Table 7.1.1, p.61",,
+Informal employment share,Male,78.4,not in uploaded 2024 pages,% of employed,"LFS 2022 Table 7.1.1, p.61",,
+Informal employment share,Female,96.6,not in uploaded 2024 pages,% of employed,"LFS 2022 Table 7.1.1, p.61",,
+Informal employment share,Agriculture,96.8,not in uploaded 2024 pages,% of sector employment,"LFS 2022 Table 7.4, p.65",,
+Informal employment share,Industry,90.5,not in uploaded 2024 pages,% of sector employment,"LFS 2022 Table 7.4, p.65",,
+Informal employment share,Service,67.8,not in uploaded 2024 pages,% of sector employment,"LFS 2022 Table 7.4, p.65",,

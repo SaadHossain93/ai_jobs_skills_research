@@ -1,0 +1,8 @@
+indicator,breakdown,value_2022,value_2024,unit,source_2022,source_2024,note
+Unemployed 15+,Total,2582,2624,thousand,LFS2022 T8.1.1 p72,LFS2024 T8.1.1 (screenshot),
+Unemployed 15+,Male,1656,1800,thousand,LFS2022 T8.1.1 p72,LFS2024 T8.1.1 (screenshot),
+Unemployed 15+,Female,926,824,thousand,LFS2022 T8.1.1 p72,LFS2024 T8.1.1 (screenshot),
+Unemployed 15-24,Total,1689,1314,thousand,LFS2022 T8.1.1 p72,LFS2024 T8.1.1 (screenshot),2024 = 15-19 (492) + 20-24 (822)
+Unemployed 15-24,Male,1117,975,thousand,LFS2022 T8.1.1 p72,LFS2024 T8.1.1 (screenshot),2024 = 394 + 581
+Unemployed 15-24,Female,572,339,thousand,LFS2022 T8.1.1 p72,LFS2024 T8.1.1 (screenshot),2024 = 98 + 241
+Unemployed 15-29,Total,,2003,thousand,,LFS2024 T8.1.1 (screenshot),2022 table uses 10-year bands (15-24 then 25-34)

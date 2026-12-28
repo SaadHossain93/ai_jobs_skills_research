@@ -1,0 +1,8 @@
+education,unemployed_thousand_2022,unemployed_thousand_2024,unemp_rate_total_2022_pct,unemp_rate_total_2024_pct,unemp_rate_female_2022_pct,unemp_rate_female_2024_pct,unemp_rate_male_2022_pct,unemp_rate_male_2024_pct,source
+None,153,173,1.07,1.25,1.49,1.6,0.87,1.09,LFS2022 T8.2.1 text p75 and T8.4.1; LFS2024 T8.2.1 and T8.4.1 (screenshots)
+Primary,322,372,1.69,1.96,1.61,2.43,1.73,1.76,same
+Secondary,739,749,2.82,2.91,2.22,1.92,3.26,3.57,same
+Higher secondary,536,407,8.78,7.13,9.02,5.37,8.67,7.84,same
+Tertiary,799,885,12.0,13.54,18.88,20.39,9.49,11.31,same
+Others,33,38,4.87,4.52,2.06,2.01,6.00,5.58,same
+Total,2582,2624,3.53,3.66,3.59,3.48,3.50,3.75,same

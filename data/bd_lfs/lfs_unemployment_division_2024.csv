@@ -1,0 +1,10 @@
+division,unemployed_total_thousand,male_thousand,female_thousand,rural_thousand,urban_thousand,figure_8_6_value_thousand,source
+Barishal,139,113,26,110,29,157,LFS2024 T8.7.1 (screenshot); Figure 8.6 printed below it
+Chattogram,584,466,118,443,141,491,same
+Dhaka,687,463,224,308,379,699,same
+Khulna,331,223,108,241,90,312,same
+Mymensingh,104,80,24,89,15,121,same
+Rajshahi,357,176,181,289,68,327,same
+Rangpur,206,138,68,148,58,240,same
+Sylhet,216,141,75,172,44,114,same
+Total,2624,1800,824,1800,824,2461,Figure 8.6 values sum to 2461 and match no table row; use the table

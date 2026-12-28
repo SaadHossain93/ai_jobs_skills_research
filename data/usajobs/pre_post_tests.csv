@@ -1,0 +1,9 @@
+flag,pre,post,z
+any_ai_match,0.3136,0.7651,78.76
+strict_pos,0.0028,0.0068,5.08
+lenient_pos,0.1177,0.3132,41.33
+ai_concept,0.0131,0.0179,3.4
+ai_concept_tech,0.0083,0.0106,2.02
+wfh,0.9991,0.9999,3.36
+proflicenses,0.7489,0.7816,6.7
+yesunion,0.2226,0.2555,6.7

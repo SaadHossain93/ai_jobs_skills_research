@@ -134,11 +134,14 @@ save(fig, "fig05_usajobs_occupation_shift")
 # Fig 6. Indeed: monthly share of postings mentioning AI, US against other countries
 ind = pd.read_csv(f"{D}/indeed/indeed_ai_share_monthly.csv", parse_dates=["date"])
 fig, ax = plt.subplots(figsize=(9, 4.2))
-for c in [c for c in ind.columns if c not in ("date", "US")]:
+for c in [c for c in ind.columns if c not in ("date", "US", "AU")]:
     ax.plot(ind.date, ind[c], color=GRAY, linewidth=1, alpha=0.8)
     ax.text(ind.date.iloc[-1] + pd.Timedelta(days=20), ind[c].iloc[-1], c, fontsize=7.5, color=TEXT2, va="center")
+# Version 1.1: Australia highlighted beside the US
+ax.plot(ind.date, ind.AU, color=ORANGE, linewidth=2.2)
+ax.text(ind.date.iloc[-1] + pd.Timedelta(days=20), ind.AU.iloc[-1] + 0.1, "Australia", fontsize=9, color=ORANGE, va="center", fontweight="bold")
 ax.plot(ind.date, ind.US, color=BLUE, linewidth=2.2)
-ax.text(ind.date.iloc[-1] + pd.Timedelta(days=20), ind.US.iloc[-1], "US", fontsize=9, color=TEXT, va="center", fontweight="bold")
+ax.text(ind.date.iloc[-1] + pd.Timedelta(days=20), ind.US.iloc[-1] + 0.7, "US", fontsize=9, color=BLUE, va="center", fontweight="bold")
 ax.axvline(pd.Timestamp("2022-11-30"), color=TEXT2, linestyle="--", linewidth=0.8)
 ax.text(pd.Timestamp("2022-12-20"), ind.drop(columns="date").max().max() * 0.95, "ChatGPT launch", fontsize=8, color=TEXT2)
 ax.set_ylabel("% of postings mentioning AI")
@@ -326,3 +329,24 @@ axes[0].legend(loc="upper left")
 fig.suptitle("Bangladesh: graduates have the highest unemployment rate, and it rose", x=0.01, ha="left", fontsize=12, fontweight="bold", y=1.03)
 source(fig, "Source: BBS Labour Force Survey 2022 and 2024, Table 8.4.1 (unemployment rate by education). 'Others' (4.87% to 4.52%) not shown.")
 save(fig, "fig14_bd_lfs_unemployment_education")
+
+# Fig 15 (version 1.1). Bangladesh: where Bdjobs ads are against where unemployed people are, by division
+dv = pd.read_csv(f"{D}/bdjobs/bdjobs_ads_by_division.csv").dropna(subset=["pct_of_unemployed_2024"])
+dv = dv.sort_values("pct_of_unemployed_2024")
+fig, ax = plt.subplots(figsize=(9, 4.4))
+yy = np.arange(len(dv))
+h = 0.38
+b1 = ax.barh(yy + h / 2 + 0.01, dv.pct_of_ads_naming_one_division, height=h, color=BLUE, label="Share of Bdjobs ads (2025-26)")
+b2 = ax.barh(yy - h / 2 - 0.01, dv.pct_of_unemployed_2024, height=h, color=ORANGE, label="Share of unemployed people (LFS 2024)")
+for bars in (b1, b2):
+    for b in bars:
+        ax.text(b.get_width() + 0.8, b.get_y() + b.get_height() / 2, f"{b.get_width():.1f}%", va="center", fontsize=8, color=TEXT)
+ax.set_yticks(yy)
+ax.set_yticklabels(dv.division)
+ax.set_xlim(0, 90)
+ax.set_xlabel("% of the Bangladesh total")
+ax.grid(axis="y", visible=False)
+ax.legend(loc="lower right")
+ax.set_title("Bangladesh: 80% of job ads name Dhaka division, which has 26% of the unemployed")
+source(fig, "Sources: Bdjobs ads that name places in exactly one division (4,114 of 5,109; see code/bdjobs_divisions.py); BBS LFS 2024, Table 8.7.1.\nAds for 'Anywhere in Bangladesh' (730), several divisions (177), abroad (63) or no place (25) are left out.")
+save(fig, "fig15_bd_ads_vs_unemployed_by_division")

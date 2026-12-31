@@ -1,0 +1,12 @@
+group,ads,pct_ads,ci95_low,ci95_high,n_ads
+sales_targets,658,12.88,11.99,13.83,5109
+digital_marketing,101,1.98,1.63,2.4,5109
+english,73,1.43,1.14,1.79,5109
+communication,55,1.08,0.83,1.4,5109
+ai_terms_broad,50,0.98,0.74,1.29,5109
+ai_terms_strict,32,0.63,0.44,0.88,5109
+excel,7,0.14,0.07,0.28,5109
+ms_office,5,0.1,0.04,0.23,5109
+python,5,0.1,0.04,0.23,5109
+data_analysis,4,0.08,0.03,0.2,5109
+sql,2,0.04,0.01,0.14,5109

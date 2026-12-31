@@ -18,7 +18,7 @@ All results are descriptive and do not show that AI caused any change.
 | Folder or file | What it holds |
 |---|---|
 | `paper.md`, `paper.pdf` | The paper |
-| `figures/` | The 14 charts in the paper (PNG) |
+| `figures/` | The 15 charts in the paper (PNG) |
 | `data/` | Processed tables for each dataset (see `data/README.md` for sources and licences) |
 | `code/` | Scripts that rebuild the tables and figures |
 | `docs/methods-log.md` | The step-by-step log of how each dataset was found, cleaned and analysed |
@@ -29,13 +29,13 @@ All results are descriptive and do not show that AI caused any change.
 You need Python 3 with pandas and matplotlib (`pip install pandas matplotlib`).
 
 1. **Figures.** From the repository root, run `python code/make_figures.py`. It rebuilds every PNG in `figures/` from the tables in `data/`.
-2. **Bangladesh job ads.** `python code/bdjobs_summary.py data/bdjobs/bdjobs_unique_ads.csv data/bdjobs/` rebuilds the Bdjobs keyword and summary tables.
+2. **Bangladesh job ads.** `python code/bdjobs_summary.py data/bdjobs/bdjobs_unique_ads.csv data/bdjobs/` rebuilds the Bdjobs keyword and summary tables. `python code/bdjobs_divisions.py` maps each ad to a division (Figure 15), and `python code/confidence_intervals.py` adds 95% intervals to the Bdjobs and Naukri keyword shares. Run both before `make_figures.py`.
 3. **US federal ads.** The raw sample (40 MB) is not included. To rebuild it, in Google Colab or on your own computer, take 420 random ads from each monthly file of [loyoladatamining/usajobs_coded](https://huggingface.co/datasets/loyoladatamining/usajobs_coded) from 2020_01 to 2025_12 with pandas `sample(n=420, random_state=1)`, add `year` and `month` columns, and save the result as one CSV. Then run `python code/usajobs_analyse.py <sample.csv> data/bls/bls_ai_exposure.csv data/usajobs/`.
 4. **Other sources.** `bash code/get_data.sh` downloads the open Indeed files. The BLS workbook, O\*NET, the Bdjobs dataset and the BBS Labour Force Survey reports are downloaded by hand from the links in `references.md`. The steps used to process the BLS, Indeed, Naukri, O\*NET and Labour Force Survey data are described in `docs/methods-log.md`; those steps were run interactively and are not yet packaged as scripts.
 
 ## Status and next steps
 
-- Version 1, December 2026.
+- Version 1.1, December 2026. Changes from version 1: five small corrections (the Canaries version date and full title, the count of extensions in section 7, two split sentences); Australia highlighted in Figure 6; 95% intervals for the Bdjobs and Naukri shares; and a new Figure 15 comparing where Bangladeshi job ads are with where unemployed people are, by division.
 - The 2024 Labour Force Survey comparison is partial: chapters 6 and 8 are covered from tables supplied as screenshots, but chapter 7 (informal employment) and chapters 9 onward of the 2024 report were not available.
 - Part two, a survey of workers and job seekers in Bangladesh shared through Facebook, is planned.
 
@@ -51,7 +51,7 @@ Copyright 2026 Saad Bin Hossain for the code, paper and figures. The datasets ar
 
 ## How to cite
 
-Bin Hossain, S. (2026). *Who Loses, Who Gains, and What Employers Ask For: AI, Jobs and Skills in the United States, India and Bangladesh*. Working paper, version 1.
+Bin Hossain, S. (2026). *Who Loses, Who Gains, and What Employers Ask For: AI, Jobs and Skills in the United States, India and Bangladesh*. Working paper, version 1.1.
 ## Building the PDF
 
 `paper.pdf` was made with `pandoc paper.md -o paper.docx --resource-path=.` and then `soffice --headless --convert-to pdf paper.docx`. Rebuild it the same way after editing `paper.md`.

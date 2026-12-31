@@ -1,0 +1,41 @@
+tagsAndSkills,pct_ads,ci95_low,ci95_high,n_ads
+python,18.8,18.15,19.46,13679
+machine learning,18.73,18.08,19.39,13679
+sql,16.68,16.06,17.31,13679
+data analysis,15.27,14.68,15.88,13679
+analytical,12.14,11.6,12.7,13679
+agile,9.12,8.65,9.61,13679
+analytics,8.96,8.49,9.45,13679
+data modeling,8.92,8.45,9.41,13679
+computer science,7.95,7.51,8.42,13679
+data,7.82,7.38,8.28,13679
+business analysis,7.62,7.19,8.08,13679
+data engineering,7.4,6.97,7.85,13679
+project management,7.03,6.61,7.47,13679
+automation,6.97,6.56,7.41,13679
+data quality,6.89,6.48,7.33,13679
+business analyst,6.7,6.29,7.13,13679
+data science,6.65,6.24,7.08,13679
+data management,5.72,5.34,6.12,13679
+aws,5.67,5.29,6.07,13679
+data processing,5.61,5.24,6.01,13679
+coding,5.4,5.03,5.79,13679
+gcp,5.32,4.96,5.71,13679
+data warehousing,4.79,4.44,5.16,13679
+pyspark,4.71,4.37,5.08,13679
+artificial intelligence,4.61,4.27,4.97,13679
+consulting,4.39,4.06,4.75,13679
+power bi,4.36,4.03,4.72,13679
+business intelligence,4.32,3.99,4.67,13679
+spark,4.28,3.95,4.63,13679
+scala,4.28,3.95,4.63,13679
+data analytics,4.25,3.92,4.6,13679
+natural language processing,4.17,3.85,4.52,13679
+monitoring,4.1,3.78,4.45,13679
+cloud,4.08,3.76,4.42,13679
+management,4.06,3.74,4.4,13679
+information technology,3.86,3.55,4.2,13679
+big data,3.83,3.52,4.16,13679
+troubleshooting,3.75,3.44,4.08,13679
+mysql,3.71,3.41,4.04,13679
+healthcare,3.6,3.3,3.93,13679
